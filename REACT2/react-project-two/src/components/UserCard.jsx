@@ -1,0 +1,15 @@
+import React from 'react'
+import love from '../assets/love.jpg'
+import './UserCard.css'
+
+const UserCard = (props) => {
+  return (
+    <div className='user-container' style={props.style} >
+      <p id='user-name'>{props.name}</p>
+      <img id='user-img' src={props.image} alt="love" />
+      <p id='user-desc'>{props.Des}</p>
+    </div>
+  )
+}
+
+export default UserCard
